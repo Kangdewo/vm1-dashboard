@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T17:22:29Z",
+  "updated_at": "2026-11-29T23:14:10Z",
   "weather_updated_at": "2026-11-29T17:22:27Z",
-  "news_updated_at": "2026-11-29T17:22:28Z",
+  "news_updated_at": "2026-11-29T23:14:10Z",
   "weather": {
     "latitude": 30.544815,
     "longitude": 104.08235,
@@ -1724,6 +1724,13 @@
   },
   "news": [
     {
+      "title": "让农业转移人口进得来留得下过得好",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRDJTeVJHSHVnUXlVbVRwMncwb01yOVVCSDNHX2xkYVUzWEFqdUVva2pwUnkxSUNSSi1pdk9Ha1BvOGFrM3hNYzFVSE5aSFZkZkFvQ1JYcGN4ZFFxT3h6OVBHZ3dVNl9fTGc4Sy1ZR2hJVWp2R2NNQ2x5Z2dRZDIwdldGTi1Kd1JOZkRfY0lsSVZpSUhzcHdFaQ?oc=5",
+      "source": "新浪财经",
+      "published": "2026-11-29T20:49+00:00",
+      "category": "chengdu"
+    },
+    {
       "title": "RON 兑 XAU：将 RONIN 转换为 黄金（金衡盎司） | 实时 RON 兑 XAU 价格 | MEXC",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LNDF0TXZ3V2llV09UX2JDeDV1dzBLLTEtZ2RUUW1FV243V0NDdldfb1VNb0JadEg4b05wUkFMUG1GN0lYQ2xUY0pCd3NLSXRQdzROaQ?oc=5",
       "source": "MEXC",
@@ -1759,13 +1766,6 @@
       "category": "finance"
     },
     {
-      "title": "破铜烂铁成香饽饽？记者一线探访",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8taExsVnBlQS05ZTdxOGZ0ekhFOTZiTmZGYWJVOEUxTTYxUmpEMWtXMElaSUVBYTR3LVlQOUJlUXVJLWVGemp1UFMxYTB6T3pieVAwVEp2bUhZZWRFeG5LME4wWQ?oc=5",
-      "source": "四川新闻",
-      "published": "2026-11-29T07:00+00:00",
-      "category": "chengdu"
-    },
-    {
       "title": "谈判陷入僵局，美国和伊朗面临再次爆发战争和冲突升级的风险。",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenVQTWFNWXhnYzhTeGRqSjhqLVJBbVJ2SXJETlpYeDNTMFFoQlktc0lIUDRuWUk5STFUUWQxVnRhTVZwMFI5SWZLblZJeXp3WVNRdTdFa0xZak5ncWM4Snd6MVM0WW05eXQ5S051NG9jUWFfTmlsUlR2RDFDYXoyMTE5WDBzQ3Zjc2VpelBfelpua2ZuWjlqZndCNGhRR1V4?oc=5",
       "source": "Vietnam.vn",
@@ -1788,12 +1788,12 @@
     }
   ],
   "gold": {
-    "price_usd_oz": 3668.5,
+    "price_usd_oz": 3696.5,
     "symbol": "XAU",
-    "updated_at": "2026-11-29T17:22:28Z",
+    "updated_at": "2026-11-29T23:13:58Z",
     "source": "Gold API"
   },
-  "gold_updated_at": "2026-11-29T17:22:29Z",
+  "gold_updated_at": "2026-11-29T23:14:10Z",
   "earthquakes": [
     {
       "magnitude": 4.3,
@@ -1804,7 +1804,9 @@
   ],
   "official_alerts": [],
   "notes": "初始化占位数据。请运行 scripts/update.py 或 GitHub Actions。未接入官方灾害预警。",
-  "earthquakes_updated_at": "2026-11-29T17:22:29Z",
-  "last_attempt_at": "2026-11-29T17:22:29Z",
-  "errors": []
+  "earthquakes_updated_at": "2026-11-29T23:14:10Z",
+  "last_attempt_at": "2026-11-29T23:14:10Z",
+  "errors": [
+    "weather: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  ]
 }
