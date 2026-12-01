@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T15:31:42Z",
+  "updated_at": "2026-12-01T06:03:00Z",
   "weather_updated_at": "2026-11-30T15:31:39Z",
-  "news_updated_at": "2026-11-30T15:31:41Z",
+  "news_updated_at": "2026-12-01T06:03:00Z",
   "weather": {
     "latitude": 30.544815,
     "longitude": 104.08235,
@@ -1724,11 +1724,53 @@
   },
   "news": [
     {
-      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News (EN)",
-      "published": "2026-11-30T15:11+00:00",
+      "title": "加息预期助美元创20个月新高，金价月线三连跌，抄底和避险各执一词！",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNemxZN2xveDkwc3hjYXAxT0h4MWFyUjluZE5xZWQ0S1JkZHVIUEo5Z1FraG5ENDN6cDN6NlRJRUY4QkNJNkp1YjJOVTJmajE1ZDhINFdMeEpSWWZ1SDFqa24wWGNHdkhseVhqVU94UWZQdWpmaFFzRkVLbjBoTS1peFE3UWJKenliM1E?oc=5",
+      "source": "www.tmgm.com",
+      "published": "2026-12-01T04:33+00:00",
       "category": "finance"
+    },
+    {
+      "title": "美债交易员的2027预警：年底狂欢后，AI清算与石油大洪水将重塑黄金原油外汇格局",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmtGS0ZTWTZINnFuc0k3dm5ubkpmaFIxRGhFYS1tNjdULVhESzUtX1lVRU9aQ2ZKQmFJY3laNW8waU9rekh2RTdqc3otaFJ2Y1oyMndQUzVoaFVuWVZna2Fic0Q0X0V1UXlmdnBNY3RfQ2Fxb0dFUzQ2Ui14cVo2c3F5aHVzUHN1?oc=5",
+      "source": "Sohu",
+      "published": "2026-12-01T03:53+00:00",
+      "category": "finance"
+    },
+    {
+      "title": "金正恩访华：朝鲜的战略时刻与国际关系",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsOVRlT1UwbGN5Vzc0U20yQ0RNcktzOWVpeTdtVHZpNF9zNzRmRlR1MjRUaHV2QUhjcEJFZmRMdEltbF9wOTRlRmY2TjkxMUhQWXF5M08wbjM4ODg?oc=5",
+      "source": "亚洲日报",
+      "published": "2026-12-01T01:52+00:00",
+      "category": "world"
+    },
+    {
+      "title": "绿色金融赋能环境发展丨2026成渝地区双城经济圈气候投融资交流会在蓉举办",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNnVlNkRHaXp0dlNNdEFqX1VwZllmUmFfTFp5MHpIdDZZbEhuYmh6S2VpM1NqVkdQMFRncWNwTHdkRG5JMGVwN2p4UjhmYXNQc1d6MkdZZGZhZUxmTDZHS3V0STM4RW9hLWc2RDRSSmJRdUpzRVQ5dzBuSFpncGdYOQ?oc=5",
+      "source": "经济参考报",
+      "published": "2026-12-01T00:51+00:00",
+      "category": "chengdu"
+    },
+    {
+      "title": "本周两大风暴来袭！全球市场大分化：美股强势反攻、美元刷新20个月新高黄金冲高跳水_金市直播",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54SExfdmFSVUZNZjlGb2E0YkhFNUZyQjk2WmlBUUZULUQweVN4R2VxaDhFNE40XzFtWmdHdTI3ejJUYW0tQk1RMnRNdEFINFk0Tm52MnNyRE9aRHQxcWZzV3ZQNFM5RjRm?oc=5",
+      "source": "黄金网",
+      "published": "2026-12-01T00:24+00:00",
+      "category": "finance"
+    },
+    {
+      "title": "傅小强：大争之世的时代逻辑及中国应对",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CTzZNeDRjWVJOcHRIenV2U0hJNmRuTVlaMS1EZ042V2N0Nnk5cjlwWGlZel9xRTFzV2ZwWE1EN2phVjdzQVVjN3pHX0xBNXhsbW1UTU1xUi1yb0E?oc=5",
+      "source": "风闻",
+      "published": "2026-11-30T21:25+00:00",
+      "category": "world"
+    },
+    {
+      "title": "新职业带来就业新机遇！四川发布“低空经济”领域找工作指引",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKbUtrMVlHNGh1c01OcEx2MFJzX2JJaUFVQkhOS0NwMUo2YjFCMWg4Zm85UmFldWc4R2RmZ3pTSGE1aWUxeXpwbzhQLThhdw?oc=5",
+      "source": "川观新闻",
+      "published": "2026-11-30T15:17+00:00",
+      "category": "chengdu"
     },
     {
       "title": "相互赋能、协同联动！四川加快构建区域协调发展新格局 | 新闻发布会实录",
@@ -1738,20 +1780,6 @@
       "category": "chengdu"
     },
     {
-      "title": "Flights grounded at Edinburgh Airport after EasyJet plane incident",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News (EN)",
-      "published": "2026-11-30T13:27+00:00",
-      "category": "finance"
-    },
-    {
-      "title": "Some Scots in higher council tax bands to get £100 energy payment",
-      "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News (EN)",
-      "published": "2026-11-30T11:56+00:00",
-      "category": "finance"
-    },
-    {
       "title": "瑞士公投放宽军售限制 背后有何考量？",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFbkdlOGVTWU5yLWIydDJHcEZHLVFLeTQ0bVhHdHJUSUxucDQtVFV1aWpKZmlRbmFLeG0zaDgwRlREazNMZ2VTUnJoTmMyb1BQdXB2VmE5b3VuQnlmVGpmUUpndExrcFJnR0dJQS1xRQ?oc=5",
       "source": "www.hkcna.hk",
@@ -1759,48 +1787,20 @@
       "category": "world"
     },
     {
-      "title": "年度计划投资完成88.1%，邛芦荥高速公路项目预计2029年建成丨冲刺四季度",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOM2p5S1VfVGl6amZGaklXdXdIb01vVUVQUDJUQ3o5cEh0UDFNcXZ0QnNUZW9SSTVzcmczZUYtZ3NwVUVPRHpHQ0hlVEhGM3VEeDZnVE51cHBvNHhGOExhNV9XMA?oc=5",
-      "source": "四川新闻",
-      "published": "2026-11-30T11:20+00:00",
-      "category": "chengdu"
-    },
-    {
       "title": "瑞士公投通过放宽武器出口 学者：瑞士正重新定义“弹性中立”",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1abXVSbkJWbE9HZUtvVmdFeHRvWVRoS3Y3RXotNmc1VkFXNjh0ZzBlSmlGNzJaS1RLMFM5ZUxZZ243NlpEUW9zRk9SU2l0ZkdmQW5xdUd4ZXp2RVJMWTRRZ3ZfRGxiMGFuTU5WbnA5Zw?oc=5",
       "source": "www.hkcna.hk",
       "published": "2026-11-30T10:03+00:00",
       "category": "world"
-    },
-    {
-      "title": "2026年四川省机器人产业发展大会在蓉举行，宇树科技与奕境汽车达成合作",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vejNYUDcxU1pURzZyeXF5YTlrQkwtQVlQcGJ6VXViV1pfWGc4UHh0b0luc0JRTTNJYlVDbm9ULWU5RFcwSWhtRg?oc=5",
-      "source": "凤凰网",
-      "published": "2026-11-30T08:17+00:00",
-      "category": "chengdu"
-    },
-    {
-      "title": "乌克兰对利比亚的袭击，泽连斯基的澄清：这对意大利和欧洲构成什么风险？",
-      "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQVnFYZkliMkp6YmhTWk0xcFlNZzVFUlAyc2FnRld3VGpFMzhUdWY4eFdoZl9mZ1FGRTU0NFFtNWVmNXZUY2QwTDRzeS1SVVV3ZHpXXzVBZUN6WC0wc3dPUng5WTA3V0R5cmFFZFdPYkUtOUhUZXZnUTNkR1Y5ZHl1YThNVW9sd0FTTDNNck1TNWwxN3pXaGlqWXJ6TXN2ZVI2SHhKWi15NWc2T1JtWDJrb0J2M3cxdkVxSGVLUzF4UGhrN0xSTWhBVkRUV1J4UFNVM0pxVzlOXy15UWVCcC1rdkJuMEtnRkhqY01MdmltTUpSUGFRRkVfMC1nZUdaSzNEdk9TYURmYl9veWlfNEFPZ2kyWlpLWm5VaTRDR3hnVWtob2JpRkhjYmJoZzJabUtQZFVIakZIa2dDYklIQzNZem90aG9FdFdfWlIwblgwQl9UQWJ1SFYzOEV6eFFJNzZ1Z1NTUEoyNDNfendrVkE3WmEzY2paOG1nRmRxa1RRRWx0X2JVcGJNNkxRcmdOSVdzQXltRldGSlp0QnNybzdIOGE3MENyMTFmX3B3SGxadEdydm16cjhuakRjbkNpQ2tQTWpNd3Z6bHhWU2lwbk9CNWtFREp6ckR4YzdKNjdn0gHmA0FVX3lxTFBGRUkzdV9DdkVpQlhpVVBBbjFfTWdpZWF6Yzl2T0dEWDFWNzl1M2FhS3BSbGhVQzZQelA0WTh5S1hjdzliQzBuQU40YTZvUkpndlB0S2ZVejVkdk0zdUVuR2RTUWJzelB0R3VpU0JWSXNvanpYMk4td0hqU0doZHBpUWpRMGhieGNScEtFWlN0alJiSXdhOWFnanFBbW43TEVzbXVMV2FZZHA0RUN3MVRPbkpncFctdlN6WHNvUjVpcTdFV1FGdE5FZmJsUEZ0bnQ4aUZsWFVKT21sM25ibmROSGNpWXJWcU9FZS1fVXcwY2NRQTF4REh4VGNHMGhMSnVtY285LUNPczlIZXY0Z0d4c3pyNEdjNDF2MGZwUm52YWNKdlQzQ2M1SzVzZzNURkFCSkp6MTV2NGc3eF9xREN2amU4TG5jZ2J1VDRaODZIU1dGVzEzTkFUUVZaZjVGLV9nd2dBN0hZWDZXdmNFVmFrQ3NBRldteFRtQTRWWVQ5b0NDbHdIQUpnVXJ2WVNlSkFGUlBoczQ2dEpnZXU3Tm5wMS1WOEY5cVdkNlNaRV8tYXNpbzU3alZjX0ZGckl6ckVVY0dmSUJLN01WOG9DLTJvQWVHNjBreDZZYlhpZW1nVUNUYzV0QQ?oc=5",
-      "source": "L'Unione Sarda",
-      "published": "2026-11-30T08:15+00:00",
-      "category": "world"
-    },
-    {
-      "title": "瑞士公投支持放宽战争物资出口规定",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmMEZENG9kUS05WWhRSTFSWlNIMFlwNzJnRWtqb0JIM3pfVW1pQWtyNnF2N2E5MldPNEpjbEh0MEVIcTJXaEV0MTBWd1FhTUp5ajJMSFVtSEV1dlF4LUFrd2gyZ0ViSUNpN2thR1ZSUmlTajAyWXphQQ?oc=5",
-      "source": "马来西亚东方日报",
-      "published": "2026-11-30T03:57+00:00",
-      "category": "world"
     }
   ],
   "gold": {
-    "price_usd_oz": 3665.820068,
+    "price_usd_oz": 3657.820068,
     "symbol": "XAU",
-    "updated_at": "2026-11-30T15:31:30Z",
+    "updated_at": "2026-12-01T06:02:31Z",
     "source": "Gold API"
   },
-  "gold_updated_at": "2026-11-30T15:31:42Z",
+  "gold_updated_at": "2026-12-01T06:03:00Z",
   "earthquakes": [
     {
       "magnitude": 4.3,
@@ -1811,7 +1811,9 @@
   ],
   "official_alerts": [],
   "notes": "初始化占位数据。请运行 scripts/update.py 或 GitHub Actions。未接入官方灾害预警。",
-  "earthquakes_updated_at": "2026-11-30T15:31:42Z",
-  "last_attempt_at": "2026-11-30T15:31:42Z",
-  "errors": []
+  "earthquakes_updated_at": "2026-12-01T06:03:00Z",
+  "last_attempt_at": "2026-12-01T06:03:00Z",
+  "errors": [
+    "weather: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  ]
 }
