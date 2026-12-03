@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T02:03:58Z",
+  "updated_at": "2026-12-03T00:17:55Z",
   "weather_updated_at": "2026-12-02T02:03:56Z",
-  "news_updated_at": "2026-12-02T02:03:58Z",
+  "news_updated_at": "2026-12-03T00:17:55Z",
   "weather": {
     "latitude": 30.544815,
     "longitude": 104.08235,
@@ -1724,87 +1724,89 @@
   },
   "news": [
     {
-      "title": "黄金又遭抛售！金价跌至3600美元附近 盯紧这些关键技术价位",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Sm5keUFIdVprWjhYMHhyZThiSDRvbm9OaS1Ec3IxNi11M0JaQy1nVGh3TkJlbXRSWlB5VnhlVEpYdW5PRmNuS1BJTWFvNV9oLTU0RVY0bW1BYzdwVVJNWENZQlhkdVoxQ09lOA?oc=5",
-      "source": "FX168财经",
-      "published": "2026-12-02T00:47+00:00",
-      "category": "finance"
-    },
-    {
-      "title": "越南的地缘政治平衡术",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiUE13NDVodHVZZTd1b1JiZXFBcEd0QlVlNEc5M25GVWRQQUlqX0w1UUNlYlhqR1ZCN2t1ampSV1hzWW5KclRtTDI3NjlaSmR2VjNZQmE0NTAyY1ZaS0E?oc=5",
-      "source": "阿波罗新闻网",
-      "published": "2026-12-02T00:45+00:00",
-      "category": "world"
-    },
-    {
-      "title": "12月2日财经早餐：美元走强叠加高利率预期，金价承压测试3600关口，特朗普称无意与伊朗达成协议支撑油价",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TeEItbGdzcm1tRkd1QXdGeWQ2UjdZa0tWQktsUnJVZjBOREMzdnBnYjh5djhVQnJUWjFPZUxLdWQ4bTI1UjBZRUVOa0c4NzBvMkIxTFhYSjRKTE0?oc=5",
+      "title": "12月3日财经早餐：金价3650附近静待非农指引，霍尔木兹海峡袭击持续，美原油创近两周新高",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kclJiR0tWdlN4TG9RYmdLQzl6UkZVQ1o3WVFJNG00bUtQY0NjVk9XRmpUb1BuOGpfTWFrTFUtdlVKS1ZTZjVTTEk5NEdBU2NzR0ViSFgxcGF0TGc?oc=5",
       "source": "汇通财经",
-      "published": "2026-12-01T23:32+00:00",
+      "published": "2026-12-02T23:28+00:00",
       "category": "finance"
     },
     {
-      "title": "法国世界报 - 金正恩访华：朝鲜正成功摆脱外交孤立，无核化目标越来越不现实",
-      "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxNVmF1ZkstSkNUMEpxR1N3YkpsOEY4c1VXQ0t3Tk5KSXFOQmw4ZWxDUUJlN1B2Tm5jcEpZcXJQdkJzV3ExRGhfQlFhbFIyc053REkzS0VYNWNIM3c0ZnRJbUFESG5GSnlPTXd5Zm5Rdk4wVVJNR0ZZZUR4Ul9EQ2xZdDRWOURzdVJURnpBUkljM0VmUW5UaEwwMDRQSDYyNnlvTDJhanRDemFqbUU2SlRHa0xRcHhTeVBtM0QwRGQyUmRnTUFwcWh0UnZ4Y2tOd0M2TEh1RzVJcmh3V3dvdEFDV25rNGE0ZnpxakV6NkFMYU1RRl8xOEk3RVdCXzNjMVkxOGE2U3llcXJCaGZMLXVwaElrZ0xnRHB4akgwcUpsMDFmdlJtTGktNkcwUXZSODExU0MtRkhMTmtuSGFxTWMxc0FmSVRSaFNDb3JzWlMxTTRDNERvYVFCNDR3Tk1KQzRsbEdNVFpVMWZVeVo2ek5aeEZieklqRURTWGxNVHhkY3cxUTEyMlNiR1U0Wk5QYURJM3ZubmRGWHlOZWM3Q2ItWmxla3V0bG1fQnY3YjY4NVBoQ2pRTUJnTzJaekVwM1lvUjJTemVMTnRCMHhoWjBCa0xpV1RGb1g0TDdINFV2VUxEM2NRcDNkR0ZqYlpHMnRmVlBNdEJCU0RIMDdyNWVsTmZtVE5EZw?oc=5",
-      "source": "RFI",
-      "published": "2026-12-01T23:21+00:00",
-      "category": "world"
-    },
-    {
-      "title": "北韩官媒：北韩领导人金正恩 启程访问中国",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPUWxBRW5pWmc3UlhDYW9PQVlaVVBHYU1wWVVMVmZ2VGZlSkNhcGxnakpxNGVqOUVyQWxJLXZCVXJaakVXWkZocVB1cGF3YUg1ZlBCaUZyYUhxbnViLUhRd2Q2cUduSGFzOEZ0UUNvY3Jycm9NSkdJUk5pdV95MkFMc2VtMlEyUUEwZEVFcDk0OFM1NmRpTnFfeEhRVl9XOVZpNW9YN0FHTkl0dXhjZDA0M3AyOHV2LW5YTDdETHFBRGdkSjNFa2ZFdTNYZ1NVU09SRElWOGlXMWp0NmJHSlhfcW1DSmlZODZxOUR3YWNXN1hEdm95eWc2T1VFbXJ5dGZWNzFEQzI4ZEZKQ3d1MzM5NW5nbXJPNWZWdlRsakZWMHJKMVpxeVB5UEpNbmNDMnFlcHBoQg?oc=5",
-      "source": "SWI swissinfo.ch",
-      "published": "2026-12-01T20:47+00:00",
-      "category": "world"
-    },
-    {
-      "title": "四川低空经济找工作“说明书”来了",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakJRV25mdThxcWdEM1VkTVNENnBtSDhiR2NVYkFxU0JLVGx3MjM1Ym9Ub1IySENZLS1lVEtrc1ZGeTNxWk1uWWJzbE5Ici1QQ09INWktb1V0b3lHTU51U3A2My1HVW1FU0szQkFENG9lVUlHa3FZOTl1TVZQczVYNnI5OWU4cnc4YVFPVQ?oc=5",
+      "title": "“投资盖碗茶”走进长三角，大邑县赴无锡开展制造业投资推介",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNXhyVGNOdVJ5S1BOdFdNdVJ3SXd3Sm9PdVoyS2hyOUV0LUhwQmdEUXlKUGs4aDNYdWhTX3ZMd2kwRk10MFZoZTVpbTdlb29KeS0zVkxTV2tLbnRaRkg2WV9IelVsOXZxRXhrT0lJeVBHVjlqbTB0MGNIaHNmclN2U0hCOEZRbDBJMU1fYQ?oc=5",
       "source": "Sohu",
-      "published": "2026-12-01T18:06+00:00",
+      "published": "2026-12-02T23:20+00:00",
       "category": "chengdu"
     },
     {
-      "title": "特朗普酝酿重磅动作！全球市场大反攻：原油暴涨5%、比特币重返6.1万美元 黄金突遭美元狙击",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1waWF3ZjhQR0NrMHd1Z3NCYWxka09vczVlNktfSnF0b1F2NXZfdF8xRC1WRkw1d3lVQkVocmZHd0p6RTdsZURyUVBoSmMzSE1GUjVhSzhrY1VxV2tjRmt3Qm5VOXdnd0R0a2JTd19reDZFem4yYWlURA?oc=5",
+      "title": "2027年全球市场十大惊人预测！美联储或被迫降息、“广场协议2.0”恐上演 日元剑指140、黄金长期牛市尚未结束",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMEdyaG1vQ2Npd0FEVmluZHFEY2dVWWpmZEg2ZWRmSU1MbnAzbnVUS016N2ZqWFBNN3ZiUlVLTXpmLU11VHk4TGlHRW1EdUlIb0pyNTQxbzFTbDY4ZlVHWUtIR1dQQTdGZXk2VkdsTnNFNmFZY251eDJmTW5keHp0UXJzT285RFhoNkJVRUZIMk4?oc=5",
       "source": "FX168财经",
-      "published": "2026-12-01T16:56+00:00",
+      "published": "2026-12-02T21:54+00:00",
       "category": "finance"
     },
     {
-      "title": "“宜居天府 更新赋能”城市行在成都启动 120个城市更新重点片区首次发布！",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnBaVU1yZlBoS3JlNTRWOXZmZDQ0MUxGTmd5NExrdmpQZWdDWlFmZU5Jby1tN3FzMGk1bEVEWWRzS1lBbUxNeHVka1ExZTJOQzd3OTZDUWVwS2hvOTVqTnlRR2s5WVdIWXZnbGxCdW10STIyaHFOYzlWYV9YQUdIWFNGSU9aclBu?oc=5",
-      "source": "Sohu",
-      "published": "2026-12-01T14:54+00:00",
+      "title": "全球市场突现分化！美联储加息50基点概率攀升 道指大涨逾400点、英伟达重挫 黄金强势反攻、比特币再失6万美元",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcEdDbGh4b295NUpzRElpLXdNakVxc0g4UmRlUThrb1VCYWFYalJ5QUR0YkQzQW1TNHFNY2Vhc3lJaEloeFhwNFF4c0s1QUcycG5ENkwyMDFnQXB0eUZfc1FvRTNMRVNVOWM5akQ2WlBuOVE0OXVlZG1NSHdmdURGR1hvbGc?oc=5",
+      "source": "FX168财经",
+      "published": "2026-12-02T17:09+00:00",
+      "category": "finance"
+    },
+    {
+      "title": "加沙：援助机构已成战争打击目标",
+      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPRXZBazd2TzBBeUloZzRXdUoxVlpiVU91b0w3R0NwNWQ5YWlHRW5DQ0RWNUpZeWNBdFFyYXVSeWt0YmNPUlJjMW9kcWo2XzRlTm85OEFUTXBUSzFIRWktT1YtX1VEakpldE93Tkg2ZGw3cGw5RWh2a2ZzN0Y5NWpyVURlMG01Uy1xVmxkNkJ4YWpabFMzLTl1SEFsd24yamtMYS1aeWdhWUJWWHJxSkRWangxQWpCeXZya19kX1VnVHNlZ3RsTDNmS0hBNV9Iby1ENlFkSVBYemZ0Ti0zTTdHa0h4aVF2TG9qVU9WaHJpbTRCR2tScXBSajBKQm01V29OUy03amU4SWg4LTNDNWM4czh2SmwtbmdoendULUdhZkwtT2J0WmQ5OGZyb1B2QUZWVGFNeUhGSDRLUndyajZ2d0FHOHZtU1hNQm5kMDQteHhBSHdaemozNE15V1VPQVlGQzhpQ1JvRk5LWkNWWklZUzNKQVRCTy1WeGFlb3RlaTRWOUNxbVNvWENnSXgtbVFYWGNfR3llcTZhTU8wc3o2U2NGeGRVTzdv?oc=5",
+      "source": "SWI swissinfo.ch",
+      "published": "2026-12-02T15:30+00:00",
+      "category": "world"
+    },
+    {
+      "title": "产教深度融合 赋能人才成长（深阅读）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wdFFodThYNDdtaUg1TV9sNU9LM2RzQkhobk9QaUV2alZyeVQ3NEo3aFRXaXc2UGVFb1gxZHRmdlk5QTJqMS1odnFVRTVZRWdjRkl3bkdXdUVRYVUyOUQ1N0s5dmdtdWs4dDlrN2hOZ2dLZkdRcGR6RFBUNWtBclU?oc=5",
+      "source": "新浪新闻_手机新浪网",
+      "published": "2026-12-02T14:56+00:00",
       "category": "chengdu"
     },
     {
-      "title": "南方财经全媒体集团",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yaHJ6TU1uUk9GcHkwSXZINHhNZ29zaEVCSWFZcWg2TEZMNVB2eWxCVXAzUHpUU2psSmhXeEdWVy1KN01YZ3VaTXphd1d2dE83cC1nVGxGMDBRVnFJWGZSSkhKamRSQQ?oc=5",
-      "source": "南方财经",
-      "published": "2026-12-01T14:01+00:00",
+      "title": "成渝，越来越像一个“超级城市”",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oLXBaSTMyT2VOVE41WGZxejJTNlhqX3hjemVodkJWNUlzOXhGREpSdTJlbGt6clNuN3NQeUt0cEtUYTlHNE1HYUtSSEk?oc=5",
+      "source": "凤凰网",
+      "published": "2026-12-02T14:42+00:00",
       "category": "chengdu"
     },
     {
-      "title": "梵蒂冈 - 拥抱自身局限所孕育的和平：乌克兰与世界的眼泪",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNV0V5cVdBS0N5cWczdHNqX1lCNHkyZWlDcVVEb1NFQ1NHdG1mYXVZX0FfZENCdl95RF9EMVlrbmZOcVViVmVfbEVxWnlhUE0wOTMyalc1WFh5QXBGZUVaWWxUWmd0OU54R2lrVzg1UjZHM1NfUkwyRDVKTjZiQnVCYTJyTzRxZGhhdFpEbTN6VWxxV2RoS003LWw5UHIyNFp3V3hISzI3SG1NY0tJazd3YWlKem5zOEk3Rm9oeVJSOW9PNEFRcFpOYndvVzJBT3FiQlVkS3p3NW9uZ3RSU0hmZFJyX1FkbzI4UkJ0VVRuWE5YNWIzczlfRllydnRXNWhBcjhQSEdvWE1MY3NJT0tIeUJUeWo3VWQ1MVB1ZGVvUkFqRm9FSHliemdRVlhpM3ZNUjY1X1JGS19FUWlJSzhreVY0cUlnVVlTakpOUjFrdHE3ZnBPV3ZPZERyeC11NGZQaFRHSUlGQjhpZGJjY1RJ?oc=5",
-      "source": "Agenzia Fides",
-      "published": "2026-12-01T12:16+00:00",
+      "title": "美战争部：中国进行太空武器测试",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPLXpKYjR6N09jTldoeklHNHNlTEFabUFUOTNZMzdiMW1wcE96NS1yUWF2MTI2V0I3YW5uaFFjM09ZU1BBMzdRUklVcS11RXRnQVRmS1RvY3Y4amYyVGFlZUd1NkpkNlFaeVdJcmp2X21sNWNobnF6LXZDaXFYUm1sUExDT0xTVDVQQkdiMFg3X2xLYzloZFVNSXRpM1Q1MDY3azlkRUdwWEF1WlZtQURBaEJFRWFvVVNSamQzamdobE54Znc1VEEzekJHc05xSFVDaHNGMHB4bUdNX0hQUFdDODMyazZvQ3VKVVZrSTFBLU1WVUVkdnJQYWRUTmRjSEhHUkww?oc=5",
+      "source": "SWI swissinfo.ch",
+      "published": "2026-12-02T12:59+00:00",
+      "category": "world"
+    },
+    {
+      "title": "卢森堡副首相兼外交、外贸大臣贝泰尔将访华并出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4UEJFRnNOamVMT19jWTlSdlNXR1lqb0Etc0RNVDIwQnNqN3lRU2JCaGhSMTRIVHVUWVU5VVV3ZGM2MWx1eDRuRm02VQ?oc=5",
+      "source": "东盟头条",
+      "published": "2026-12-02T09:01+00:00",
+      "category": "world"
+    },
+    {
+      "title": "欧安组织卢加诺会议开幕在即：谁将接掌2027年主席国？",
+      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxOMjZhem1JSkFOVVJnTEduQVd1S3dGWmhqOE1tYnFqYnhWcG9oeEV0cWQ4bERtVlVCQmJTNXBEZFJIb0lSWE5VdGo5SmVjendyZ3EzalQwRmtpdlZwZVJZVnNCcjE0QzNUdDFaZURfNHp6STNJQlcydmVmeHpxZUR2anRhbkhrdkhMcFR6VGtPZmJQRWdqRU5fNWtFbFpBYU9Hc2JRQ1dkR1NiejZidnJiN1MtMEU3QkpzTVZYb05ESUV1LWpPc1NTYU04REhzVEdkblZVLWc5Vm9kc3lpeWQ3X1NqTmYtODlzQTdTeU9uX0ZWVmU0cldmR1dpcXVJMmpHcXlOY1V1UWFMV1hXTUZWaGhuQlhUTjlfTnpURUpBakhvMkl4XzMxZEp1NDQwMXd6N0duY0JucW5fVHZhYmFWbWVhUHh6T1F0S0FFWGYyT0tmS3ZvNTRWSC1JazcyWmtOT3IwRW5HMnZ6R1h1Tm1lZzdFaHdxNy1FV0VZU3JGRU1GRU0zZXM1eEJjVWRYRnJCUGpNLURtV0VFS0pQQVlDQnZjYk4wMEo0eF9vMzlHWXo5UU1mMkxabzBLMFV0UVAyYTdUUQ?oc=5",
+      "source": "SWI swissinfo.ch",
+      "published": "2026-12-02T08:43+00:00",
       "category": "world"
     }
   ],
   "gold": {
-    "price_usd_oz": 3583.919922,
+    "price_usd_oz": 3643.330078,
     "symbol": "XAU",
-    "updated_at": "2026-12-02T02:03:44Z",
+    "updated_at": "2026-12-03T00:17:46Z",
     "source": "Gold API"
   },
-  "gold_updated_at": "2026-12-02T02:03:58Z",
+  "gold_updated_at": "2026-12-03T00:17:55Z",
   "earthquakes": [],
   "official_alerts": [],
   "notes": "初始化占位数据。请运行 scripts/update.py 或 GitHub Actions。未接入官方灾害预警。",
-  "earthquakes_updated_at": "2026-12-02T02:03:58Z",
-  "last_attempt_at": "2026-12-02T02:03:58Z",
-  "errors": []
+  "earthquakes_updated_at": "2026-12-03T00:17:55Z",
+  "last_attempt_at": "2026-12-03T00:17:55Z",
+  "errors": [
+    "weather: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  ]
 }
