@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T18:47:50Z",
+  "updated_at": "2026-12-20T21:57:30Z",
   "weather_updated_at": "2026-12-20T18:47:49Z",
-  "news_updated_at": "2026-12-20T18:47:50Z",
+  "news_updated_at": "2026-12-20T21:57:30Z",
   "weather": {
     "latitude": 30.544815,
     "longitude": 104.08235,
@@ -1724,6 +1724,13 @@
   },
   "news": [
     {
+      "title": "截至2026年12月21日，黄金价格仍处于盘整区间，多种因素“抑制”了这种贵金属的价格，导致市场没有明确的方向。",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT3JoZDJ2QjdubmkzeHV1X0UwVHcwOExqMTJCQ1NoUVMxRjdwQklUWXI1N3hTbVhQTTF6LWJoYm5HUUg5dm4yMjdpdG5tOXBDYldoSlJDOC1lXzEzdFZ0dVlXWjdWOE9aYzN5Q1RKNlE2enRRWERfNWM3dXhLRnQxYVF0MTZTVl9XUW5sSnp3MUJOZmJiWU5YeTN0VUhTV2NFWUlvYmRWdlJSSGtfUGtPZzM5QnJ5Sk5GVHBNVUdSVnpqN1hZVkt4MnNveHVKVXc4a1FQN2N5TDRIdw?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-20T18:46+00:00",
+      "category": "finance"
+    },
+    {
       "title": "塞尔维亚 军 工厂 爆炸 揭开 俄乌 战争 利益 冲突 普京 军事 威慑 与 美国 战略 施压 冲击 习近平 海外 布局",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTlo3ZDVQNjZRRkYwOGU2VFNNRk9fY29MaEFqZjdVMnV4RWxSZUNJTUctMjJyRi1KY1poUXYyaG1Md2xsRjE0WHA1MzdKZUx2TGU4d1pYYVlWTkg0ekRMbW5VUEVWUGZtcTN2WFNGbTN1RFJRQmtOdXk2Wnoxb1VzdFM1N0ZzQ1R6RE9qREQ2cWVaeHJmU1hONDdwNzdGb2gtQmxGR0R6bWNPYWNDMzNYUkwtdFV5Zw?oc=5",
       "source": "chinafocus.news",
@@ -1783,14 +1790,16 @@
   "gold": {
     "price_usd_oz": 3657.75,
     "symbol": "XAU",
-    "updated_at": "2026-12-20T18:47:32Z",
+    "updated_at": "2026-12-20T21:57:02Z",
     "source": "Gold API"
   },
-  "gold_updated_at": "2026-12-20T18:47:50Z",
+  "gold_updated_at": "2026-12-20T21:57:30Z",
   "earthquakes": [],
   "official_alerts": [],
   "notes": "初始化占位数据。请运行 scripts/update.py 或 GitHub Actions。未接入官方灾害预警。",
-  "earthquakes_updated_at": "2026-12-20T18:47:50Z",
-  "last_attempt_at": "2026-12-20T18:47:50Z",
-  "errors": []
+  "earthquakes_updated_at": "2026-12-20T21:57:30Z",
+  "last_attempt_at": "2026-12-20T21:57:30Z",
+  "errors": [
+    "weather: HTTP Error 429: Too Many Requests"
+  ]
 }
