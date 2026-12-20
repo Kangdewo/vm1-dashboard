@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T02:17:50Z",
-  "weather_updated_at": "2026-12-20T02:17:48Z",
-  "news_updated_at": "2026-12-20T02:17:49Z",
+  "updated_at": "2026-12-20T08:17:50Z",
+  "weather_updated_at": "2026-12-20T08:17:48Z",
+  "news_updated_at": "2026-12-20T08:17:49Z",
   "weather": {
     "latitude": 30.544815,
     "longitude": 104.08235,
-    "generationtime_ms": 1.4270544052124023,
+    "generationtime_ms": 1.3824701309204102,
     "utc_offset_seconds": 28800,
     "timezone": "Asia/Shanghai",
     "timezone_abbreviation": "GMT+8",
@@ -22,15 +22,15 @@
       "wind_gusts_10m": "km/h"
     },
     "current": {
-      "time": "2026-12-20T10:15",
+      "time": "2026-12-20T16:15",
       "interval": 900,
-      "temperature_2m": 3.1,
-      "relative_humidity_2m": 72,
-      "apparent_temperature": 0.2,
+      "temperature_2m": 8.2,
+      "relative_humidity_2m": 48,
+      "apparent_temperature": 5.1,
       "weather_code": 0,
-      "wind_speed_10m": 3.6,
-      "wind_direction_10m": 3,
-      "wind_gusts_10m": 13.0
+      "wind_speed_10m": 4.5,
+      "wind_direction_10m": 344,
+      "wind_gusts_10m": 16.2
     },
     "hourly_units": {
       "time": "iso8601",
@@ -780,36 +780,36 @@
         12.1,
         11.6,
         10.6,
-        10.3,
         9.8,
-        9.5,
         9.3,
-        8.7,
-        8.2,
-        7.7,
-        7.2,
-        6.9,
-        6.6,
-        6.4,
-        6.2,
-        5.8,
-        5.5,
-        5.8,
+        9.1,
+        9.3,
+        9.2,
+        9.0,
+        8.5,
+        7.9,
         7.4,
-        9.6,
-        11.5,
-        12.8,
-        13.8,
-        14.4,
-        14.8,
-        14.9,
-        14.5,
-        13.4,
-        11.7,
-        10.4,
-        9.8,
-        9.5,
-        9.1
+        7.1,
+        6.9,
+        6.7,
+        6.2,
+        5.5,
+        5.5,
+        6.6,
+        8.3,
+        9.7,
+        10.8,
+        11.6,
+        12.2,
+        12.4,
+        12.4,
+        12.2,
+        11.9,
+        11.4,
+        10.8,
+        10.1,
+        9.3,
+        8.6
       ],
       "weather_code": [
         0,
@@ -1169,32 +1169,32 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
         1,
         1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
         2
       ],
       "precipitation_probability": [
@@ -1561,6 +1561,12 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         1,
         2,
@@ -1568,20 +1574,14 @@
         3,
         3,
         3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
         2,
         2,
-        1,
         1,
         0,
         0,
         0,
-        0
+        0,
+        1
       ]
     },
     "daily_units": {
@@ -1627,8 +1627,8 @@
         11.9,
         12.1,
         13.8,
-        12.8,
-        14.9
+        12.6,
+        12.4
       ],
       "temperature_2m_min": [
         -0.9,
@@ -1646,7 +1646,7 @@
         -0.0,
         1.0,
         1.8,
-        5.5
+        5.4
       ],
       "weather_code": [
         1,
@@ -1663,8 +1663,8 @@
         3,
         0,
         3,
-        2,
-        2
+        3,
+        3
       ],
       "precipitation_probability_max": [
         0,
@@ -1699,8 +1699,8 @@
         6.9,
         6.2,
         5.7,
-        7.5,
-        7.6
+        7.2,
+        8.9
       ],
       "wind_gusts_10m_max": [
         16.6,
@@ -1717,18 +1717,25 @@
         15.8,
         20.2,
         13.3,
-        12.2,
-        7.6
+        12.7,
+        8.3
       ]
     }
   },
   "news": [
     {
-      "title": "习近平倡中俄美坚持相互尊重和平共处",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWjJ6TkYtbGNCdGREaUVEanYwUGlOSk1qZ3p3SGhqVWlyNExqUG9laWdfU24tNHk3a0g2RVRHb2tzTlRrbTBSb1k2TEVQMFFSN3pfZnZjamlaeDhKNEdMRU56ZjhuYWFsaVpDdHotdks4NzRBbW9oSDFlUjNfUzVuNEZxUm9IUUhXY0pNbEp6ZE1JNmcwX3c?oc=5",
-      "source": "TDM",
-      "published": "2026-12-19T17:04+00:00",
+      "title": "从迈阿密之行看中国元首外交的格局与担当",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iM25oVUMzMWFza01kN2o5OUFjVkxaSjU1RjZNTFBQVjVOQ2d2YkZfYVNuZi1iOUpPckVGdUpyY3hsOGlpQjcxTy1WZWNtV0p5RHNEbFNZTnV3YUR1bnc?oc=5",
+      "source": "京报网",
+      "published": "2026-12-20T07:52+00:00",
       "category": "world"
+    },
+    {
+      "title": "全球央行加息压制金价，机构预计2027年有望回升",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SOVZLQW1HVEJqbnpDT2w1NHdfVUVmS1dGVDEzLXJBdGlvTFk0TzBUTnZ0TENJZ3c0NHVTRTdlMC1wdDB0dFN3V2UtbU5CRzRkNlFXNDFFdVJUMmlU?oc=5",
+      "source": "www.caiwennews.com",
+      "published": "2026-12-20T02:00+00:00",
+      "category": "finance"
     },
     {
       "title": "美国参议院将调查特朗普如何将美国拖入伊朗战争",
@@ -1745,52 +1752,31 @@
       "category": "chengdu"
     },
     {
+      "title": "瞄准“超级IP消费枢纽”，成都将进一步拓展消费场景",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVo3dGxMTE5LZlBMczlzbFA0ZWhLS0tyLUhWTVFWQVNpRmZmbU03a3JCYUJ1dFFQelViWlpWNnFSOEpMSTdjTEIzWm5sek80bUZlQzN6TmdURjRDNFdNOGhWdlhmYVppN0hoU3VFVWtEN29YZThDWVR5VURCNndDWWwydjFvX0Q3?oc=5",
+      "source": "Sohu",
+      "published": "2026-12-19T13:18+00:00",
+      "category": "chengdu"
+    },
+    {
       "title": "四川半导体与AI产业如何双向融合？这场活动给出答案",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FdTkwODVMY0YtRjVCbDhkTVQwNTRBMkVneXJwcUpCaHlkTDhsTVhhMUZ5V2ZoNnVwYWRCdklPMURWQTJ5VWNibHFheWljNUk3aGd3Y21tRnlic2dnNFVPWEJLSQ?oc=5",
       "source": "四川新闻",
       "published": "2026-12-19T13:14+00:00",
       "category": "chengdu"
-    },
-    {
-      "title": "成都“三好”家居建材产业合作暨蜀州新城推介活动举行",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05aHQyYUtnVTI3MnM5TVViZ2V2WHFoTkNHczgtcVV2X0RqUnpZX2hrc2FVbl9YbVdvZnd5bVpaTVh0R3ptclVVMm9KRmRKWVNnbWN1RWdncFd3TERaX2Y1TTRnRnAtc2RzSzhMajY2aw?oc=5",
-      "source": "央广网",
-      "published": "2026-12-19T07:05+00:00",
-      "category": "chengdu"
-    },
-    {
-      "title": "EVA 兑 XAU：将 EverValue Coin 转换为 黄金（金衡盎司） | 实时 EVA 兑 XAU 价格",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPN2QwYlVoNHh5WllvRDZXcVBkUUZNRE8xY2U2cDluZXVjOGtZc25RN0JuY0hmWVhLemFPeXhhVDVqaHZxcjNKZlpyNW82NzFfRUVoZw?oc=5",
-      "source": "MEXC",
-      "published": "2026-12-19T06:43+00:00",
-      "category": "finance"
-    },
-    {
-      "title": "GOLD(XAUT) 兑 XDR：将 Tether Gold 转换为 特别提款权 | 实时 GOLD(XAUT) 兑 XDR 价格",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51N0ZFTkZuejFIR0RjRWl0U0dPWTliN2ZLeE5vbFVWLUtSRVctSnBoaVZOaVpoU3N0ZWZ2dzM0TUNoQVNFbEhSUE1WZUhRUlRDUnNmX05XY1BPaExtUEE?oc=5",
-      "source": "MEXC",
-      "published": "2026-12-19T04:42+00:00",
-      "category": "finance"
-    },
-    {
-      "title": "SJC黄金价格上涨至1.36亿越南盾/盎司，为年末投资提供了又一选择。",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ2pycmxJTGhJR2lTb3VNZE9Jd0RyTGFIQjhqY1NMV2tuMl8tN2Zub2dWNHVVNVhkWDBicnVYdFVmMXFEZGJhb3BLRTRoNFdoQl9WSTBHQXNVZmlma2xCemlzeUtxZTlCemg4WXJUZ25GZkVILVpvdF9vT25sU1l2RzhvWFNtLWRwNHNXWU93WVloYlN5RFhBNjZFRHllRDlTczJ6OQ?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-19T03:27+00:00",
-      "category": "finance"
     }
   ],
   "gold": {
     "price_usd_oz": 3657.75,
     "symbol": "XAU",
-    "updated_at": "2026-12-20T02:17:30Z",
+    "updated_at": "2026-12-20T08:17:31Z",
     "source": "Gold API"
   },
-  "gold_updated_at": "2026-12-20T02:17:50Z",
+  "gold_updated_at": "2026-12-20T08:17:50Z",
   "earthquakes": [],
   "official_alerts": [],
   "notes": "初始化占位数据。请运行 scripts/update.py 或 GitHub Actions。未接入官方灾害预警。",
-  "earthquakes_updated_at": "2026-12-20T02:17:50Z",
-  "last_attempt_at": "2026-12-20T02:17:50Z",
+  "earthquakes_updated_at": "2026-12-20T08:17:50Z",
+  "last_attempt_at": "2026-12-20T08:17:50Z",
   "errors": []
 }
