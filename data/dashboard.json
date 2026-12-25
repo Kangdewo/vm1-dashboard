@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25T00:50:26Z",
-  "weather_updated_at": "2026-12-25T00:50:24Z",
-  "news_updated_at": "2026-12-25T00:50:26Z",
+  "updated_at": "2026-12-25T07:05:39Z",
+  "weather_updated_at": "2026-12-25T07:05:37Z",
+  "news_updated_at": "2026-12-25T07:05:39Z",
   "weather": {
     "latitude": 30.544815,
     "longitude": 104.08235,
-    "generationtime_ms": 2.1799802780151367,
+    "generationtime_ms": 2.063632011413574,
     "utc_offset_seconds": 28800,
     "timezone": "Asia/Shanghai",
     "timezone_abbreviation": "GMT+8",
@@ -22,15 +22,15 @@
       "wind_gusts_10m": "km/h"
     },
     "current": {
-      "time": "2026-12-25T08:45",
+      "time": "2026-12-25T15:00",
       "interval": 900,
-      "temperature_2m": 2.6,
-      "relative_humidity_2m": 58,
-      "apparent_temperature": -1.4,
-      "weather_code": 1,
-      "wind_speed_10m": 8.6,
-      "wind_direction_10m": 8,
-      "wind_gusts_10m": 15.8
+      "temperature_2m": 9.8,
+      "relative_humidity_2m": 35,
+      "apparent_temperature": 5.8,
+      "weather_code": 0,
+      "wind_speed_10m": 8.9,
+      "wind_direction_10m": 52,
+      "wind_gusts_10m": 24.8
     },
     "hourly_units": {
       "time": "iso8601",
@@ -780,36 +780,36 @@
         11.4,
         10.6,
         9.5,
-        8.8,
-        8.7,
-        9.1,
-        9.8,
-        9.8,
-        9.6,
+        9.2,
         9.0,
-        8.2,
-        7.6,
-        7.5,
-        7.7,
-        7.6,
-        7.0,
-        6.3,
+        9.1,
+        9.5,
+        9.4,
+        9.2,
+        9.0,
+        8.7,
+        8.3,
+        7.8,
+        7.2,
+        6.7,
         6.1,
-        7.0,
-        8.5,
-        9.9,
-        10.9,
-        11.8,
-        12.4,
-        12.8,
+        5.6,
+        5.8,
+        7.1,
+        9.2,
+        11.0,
+        12.2,
+        13.2,
+        13.8,
+        14.2,
+        14.2,
+        13.9,
         13.0,
-        12.8,
-        12.1,
-        11.1,
-        10.1,
-        9.3,
-        8.5,
-        8.0
+        11.6,
+        10.7,
+        10.7,
+        11.2,
+        11.5
       ],
       "weather_code": [
         1,
@@ -1169,33 +1169,33 @@
         1,
         1,
         1,
+        2,
+        2,
+        2,
         3,
         3,
         3,
         3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3,
-        3
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
       ],
       "precipitation_probability": [
         0,
@@ -1554,34 +1554,34 @@
         1,
         1,
         2,
+        3,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        4,
+        3,
+        2,
+        2,
         1,
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1,
-        1,
-        2
+        2,
+        3,
+        4,
+        5,
+        6,
+        6,
+        6,
+        5
       ]
     },
     "daily_units": {
@@ -1627,8 +1627,8 @@
         13.5,
         12.9,
         12.7,
-        11.8,
-        13.0
+        12.1,
+        14.2
       ],
       "temperature_2m_min": [
         2.0,
@@ -1646,7 +1646,7 @@
         4.4,
         3.4,
         5.7,
-        6.0
+        5.5
       ],
       "weather_code": [
         2,
@@ -1682,7 +1682,7 @@
         9,
         10,
         10,
-        2
+        6
       ],
       "wind_speed_10m_max": [
         9.9,
@@ -1700,7 +1700,7 @@
         8.6,
         6.3,
         8.9,
-        8.5
+        7.0
       ],
       "wind_gusts_10m_max": [
         26.3,
@@ -1718,23 +1718,65 @@
         25.6,
         18.4,
         26.6,
-        10.8
+        6.5
       ]
     }
   },
   "news": [
     {
-      "title": "《纽时》说是“灾难一年” 川普怒甩18政绩反呛",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NLXU5Vl9CVFE1aktRTzJqYmhQSFI5dnRfUllaRVBFcGRCWldoS0pKNlI5Y0pPUTR2TVVlV2JEaktGWUFDUkZqWTdUZTFLTDB0ZDFwRkJONWRIZzZfeHdGaThn?oc=5",
-      "source": "焦点新闻",
-      "published": "2026-12-24T23:13+00:00",
+      "title": "2026年塑造世界格局的关键国际事件",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWJlSkRWcVhJWDJfdFc3QkNCcDU3OHBUNW01SGN2VWNIbWwtVDA0SW1DSTVjNlJPc0lFVVNDQlpXc205UmxMSlh2Q3ZlMnhCUDV2WXdGa3FSVTlWal9TU1I3TkkyMC1qbm8xQm4tUjhRbkZuMk5KYS1DaUN0MWNsamJiZElXTkxPZk1TU2dxVQ?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-25T04:30+00:00",
       "category": "world"
+    },
+    {
+      "title": "四川：到2030年数字经济核心产业增加值迈上万亿元台阶",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ldTJEOFNDSzJYbF9LOWdkS05ITXJpbjVzZkNSTXpGQlJZM1p0ZE1vVk9JemowNVlobDlEYTY3R3RRSkZYU0dDNDNLM0lUWTctYmt6ZTBR?oc=5",
+      "source": "集微网",
+      "published": "2026-12-25T03:40+00:00",
+      "category": "chengdu"
+    },
+    {
+      "title": "侯友宜交棒李四川送2份礼谈卸任后规划- 中国评论新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GSzAxeUxSZWN0TURuX3hLSUE0YUw4cEoxdDZRNUdiV2FpM3NFYnRwNDNsZ05lUFJaRkdqVTRBNUtoaUtrQWNCZGJpVVFaZjdyaFFULXNJdm5nQjhpV3lwbjdB?oc=5",
+      "source": "中國評論新聞",
+      "published": "2026-12-25T03:40+00:00",
+      "category": "chengdu"
+    },
+    {
+      "title": "到2030年 四川将实现90%的县级行政中心30分钟上高速",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdGh2SVZ0cjhJZjNzbHdlcHBzT1ZWZUJOQWlxWlRsSERTaXdyaG5rbWZoWnRUYTA5dklxd1A4Nmc0dHpTSGNtTXFrNjNiMlBENUt4THB4OGExQmVDNW1vdDB2SHkxYWhjd1JUOWxSMHV3SlBmOXFYOHh0VUI2WDhZRmpvT3I0Vng4?oc=5",
+      "source": "搜狐网",
+      "published": "2026-12-25T03:36+00:00",
+      "category": "chengdu"
+    },
+    {
+      "title": "澳元，正式开始反弹！",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qUlJUZk5Ed2dzNDRUbG54NWRES0t0a0g4cFU5ZzI1VGFqZXBIdU4xcTdVcnpySFBaWHUzc0VGLXRNU2xSd2pSdUloOHgxbktHSVkyLUVB?oc=5",
+      "source": "yeeyi",
+      "published": "2026-12-25T01:48+00:00",
+      "category": "finance"
+    },
+    {
+      "title": "Aurra Markets：【 2027 年黄金与白银市场展望】3,000 美元与 35 美元关键支撑位",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GSW4zeWFJbGh4Z1I2emtZN2dfaVNUNEtLMG5xcHRrV21EcTdzdnk3aTBTSkFTZk1TTnNwX2RoLTRhVzhmWVZvOUZfVE5oS2RyMVFxdERma2FkbDFKa0pPbQ?oc=5",
+      "source": "英为财情 Investing.com",
+      "published": "2026-12-25T01:17+00:00",
+      "category": "finance"
     },
     {
       "title": "百川金句③｜乌克兰战场揭示了三大“硅基战争”新定律",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fSl9GSEJHY3NBVC1mcnJVYlpWZWdONUFhWm5nc05Qd05xODJHWWVGSEZ0QzhoODJ3a0JvQUw2LWpFckVIYWJMM05nMlUwdDRlNWMzZ3hPSGtsN1U?oc=5",
       "source": "风闻",
-      "published": "2026-12-24T19:07+00:00",
+      "published": "2026-12-25T01:07+00:00",
+      "category": "world"
+    },
+    {
+      "title": "《纽时》说是“灾难一年” 川普怒甩18政绩反呛",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NLXU5Vl9CVFE1aktRTzJqYmhQSFI5dnRfUllaRVBFcGRCWldoS0pKNlI5Y0pPUTR2TVVlV2JEaktGWUFDUkZqWTdUZTFLTDB0ZDFwRkJONWRIZzZfeHdGaThn?oc=5",
+      "source": "焦点新闻",
+      "published": "2026-12-25T00:08+00:00",
       "category": "world"
     },
     {
@@ -1745,66 +1787,24 @@
       "category": "world"
     },
     {
-      "title": "XAUUSD|黄金现货|价格:3628.950|涨跌幅:+9.240",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55b1VCVnAxVHFuVlpUNWNfQTNtQmVnLXN4NkhXU1U3enBRQ3JwYURvMGFGdGQ1aXREbWVGZTUxU1dLSVg5QnZqSEsyeEJVZTNSdi1EZmlfTVBXZ0xaamZvQXRIMXVWRkFGVWRB?oc=5",
-      "source": "TradingKey",
-      "published": "2026-12-24T17:13+00:00",
-      "category": "finance"
-    },
-    {
-      "title": "数字四川“十五五”规划出炉 生活场景加速“数智化”",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoX1RNWUhzcHJvYUYwcnRLQ2tMZjUxSUN6cHl6VllGQjF1YkRjUDJEWElLWXl4Ui0xd3pzcEhQX2FhQll3VFdsSHpMWF9KWFVFZkRWM1FNVDRTWTVRaXJuLUNEUFBtZ2pMWkVMSDdn?oc=5",
-      "source": "央广网",
-      "published": "2026-12-24T16:15+00:00",
-      "category": "chengdu"
-    },
-    {
       "title": "PROVE 兑换 白银（金衡盎司）（XAG）：Succinct 兑 白银（金衡盎司）实时汇率换算",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RR1ZacndiOFFvMlItbzRuVjF4X2VCS09IcnBoQk8yRzVkcjA5dEhKTDlkS0lLcUpvYlBaRWota3A5TmV5T3cxR3U5c3ZHNDRWN3FFOENtaw?oc=5",
       "source": "MEXC",
       "published": "2026-12-24T15:46+00:00",
       "category": "finance"
-    },
-    {
-      "title": "高盛2027宏观展望：贵金属，仿佛又到2022年",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUYl8yYXVyV18xM0NwZWppLWNhekp0UHB4allPYzBIbGFUeF9oUFBhc0VWWjd2VFA2LW4wNFV1anVmN1BVa1lyMy05MnNBMS01bkZYUGgycjhCQ0UzTG9IYk0xTWxkNHpXSjNKX3hMTl9nbFhtU2wwVy1HcE0yVTQ?oc=5",
-      "source": "PANews",
-      "published": "2026-12-24T15:42+00:00",
-      "category": "finance"
-    },
-    {
-      "title": "下一个五年，成资如何携手做强临空经济产业带？丨市州观察",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkVkh1S0hCakQ2aWw4ZVB6WllDUG4tQXpNYXpQM1NldmFrdnFxWDlXTUp6aVhlNEgwbzFUUmZMS3lPZFVVekJ3cXJCZHZvZFZKU1RqaDFmNVl3M2VjX3NZT1hQdw?oc=5",
-      "source": "四川新闻",
-      "published": "2026-12-24T12:50+00:00",
-      "category": "chengdu"
-    },
-    {
-      "title": "俄罗斯突然宣布全线停火",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOclltSHRRdGI0M1gyN0FTWDUyYmNHcXdXVmNUSmF6cV9CN2IyN0ctajFKdWhFOHI5aGN5S25SSGRWeGhiMmlUdG9jUVNCM3AyQkNUckktUjdhSzVTMWEwTEIzVklNRURDQjVzRHZERWtQNzJsYlc3WEtWZGlSNFpZMmd0cGlMWVQ3Vk5QbQ?oc=5",
-      "source": "搜狐网",
-      "published": "2026-12-24T09:15+00:00",
-      "category": "world"
-    },
-    {
-      "title": "“一区一城”新方位中 “桥头堡”何以更关键？",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVkZ3YkV6bzlnUmpPSjhFVkhEZHNfTXZsQVdyQXdtVnY4REZXQnhRV3lUeGpoeTZPVDgyVWZSaTd2NGJTU0Eyb3UtM2s5eWpqWXVvaHdoRWhJV2tmZUhLOG9KSlJJd3ZKNnJ5amNGVXFnVEdZYXRwNlkyNFpZTENhMDdROFJPRkVkWkJkSFo0aHl3eldnR0JkYVFzVzF4MkNnQUhuQlZmTXB2UGJCNTJmRG9lMDN2eXRkWVJaWW1KWURkclRkWXJYM2NjTTRsZjlnMDh2dF9qRDQ?oc=5",
-      "source": "新浪财经_金融信息服务商",
-      "published": "2026-12-24T08:36+00:00",
-      "category": "chengdu"
     }
   ],
   "gold": {
     "price_usd_oz": 3636.98999,
     "symbol": "XAU",
-    "updated_at": "2026-12-25T00:50:11Z",
+    "updated_at": "2026-12-25T07:05:11Z",
     "source": "Gold API"
   },
-  "gold_updated_at": "2026-12-25T00:50:26Z",
+  "gold_updated_at": "2026-12-25T07:05:39Z",
   "earthquakes": [],
   "official_alerts": [],
   "notes": "初始化占位数据。请运行 scripts/update.py 或 GitHub Actions。未接入官方灾害预警。",
-  "earthquakes_updated_at": "2026-12-25T00:50:26Z",
-  "last_attempt_at": "2026-12-25T00:50:26Z",
+  "earthquakes_updated_at": "2026-12-25T07:05:39Z",
+  "last_attempt_at": "2026-12-25T07:05:39Z",
   "errors": []
 }
